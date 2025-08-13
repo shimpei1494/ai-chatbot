@@ -1,0 +1,22 @@
+{
+	"editor.formatOnSave": true,
+	"editor.insertSpaces": true,
+	"editor.tabSize": 2,
+	"files.autoSave": "onFocusChange",
+
+	// 共通のコードアクション設定
+	"editor.codeActionsOnSave": {
+		"source.organizeImports": "explicit"
+	},
+
+  // 既定フォーマッタをBiomeに
+  "editor.defaultFormatter": "biomejs.biome",
+  "[javascript]": { "editor.defaultFormatter": "biomejs.biome" },
+  "[typescript]": { "editor.defaultFormatter": "biomejs.biome" },
+  "[javascriptreact]": { "editor.defaultFormatter": "biomejs.biome" },
+  "[typescriptreact]": { "editor.defaultFormatter": "biomejs.biome" },
+  "[json]": { "editor.defaultFormatter": "biomejs.biome" },
+
+  // プロジェクトに biome.json がないと動かさない（誤作動防止）
+  "biome.requireConfiguration": true
+}
