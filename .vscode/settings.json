@@ -6,7 +6,7 @@
 
   // 共通のコードアクション設定
   "editor.codeActionsOnSave": {
-    "source.organizeImports": "explicit"
+    "source.organizeImports.biome": "explicit"
   },
   // Biome設定
   "biome.lsp.bin": "node_modules/@biomejs/biome/bin/biome",

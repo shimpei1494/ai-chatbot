@@ -1,5 +1,8 @@
 "use client";
 
+import { useChat } from "@ai-sdk/react";
+import { GlobeIcon } from "lucide-react";
+import React, { useState } from "react";
 import { Conversation, ConversationContent, ConversationScrollButton } from "@/components/ai-elements/conversation";
 import { Loader } from "@/components/ai-elements/loader";
 import { Message, MessageContent } from "@/components/ai-elements/message";
@@ -20,9 +23,6 @@ import { Reasoning, ReasoningContent, ReasoningTrigger } from "@/components/ai-e
 import { Response } from "@/components/ai-elements/response";
 import { Source, Sources, SourcesContent, SourcesTrigger } from "@/components/ai-elements/source";
 import { AVAILABLE_MODELS, DEFAULT_MODEL } from "@/config/models";
-import { useChat } from "@ai-sdk/react";
-import { GlobeIcon } from "lucide-react";
-import React, { useState } from "react";
 
 const ChatBotDemo = () => {
   const [input, setInput] = useState("");
