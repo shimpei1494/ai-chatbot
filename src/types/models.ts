@@ -8,7 +8,7 @@ export interface AIModel {
   /** API で使用されるモデル識別子 */
   value: string;
   /** モデルの提供元 */
-  provider: 'openai' | 'anthropic' | 'google' | 'deepseek';
+  provider: "openai" | "anthropic" | "google" | "deepseek";
   /** モデルの説明（オプション） */
   description?: string;
   /** 最大トークン数（オプション） */

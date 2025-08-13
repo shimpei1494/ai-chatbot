@@ -1,14 +1,15 @@
 {
-	"editor.formatOnSave": true,
-	"editor.insertSpaces": true,
-	"editor.tabSize": 2,
-	"files.autoSave": "onFocusChange",
+  "editor.formatOnSave": true,
+  "editor.insertSpaces": true,
+  "editor.tabSize": 2,
+  "files.autoSave": "onFocusChange",
 
-	// 共通のコードアクション設定
-	"editor.codeActionsOnSave": {
-		"source.organizeImports": "explicit"
-	},
-
+  // 共通のコードアクション設定
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  // Biome設定
+  "biome.lsp.bin": "node_modules/@biomejs/biome/bin/biome",
   // 既定フォーマッタをBiomeに
   "editor.defaultFormatter": "biomejs.biome",
   "[javascript]": { "editor.defaultFormatter": "biomejs.biome" },
