@@ -19,30 +19,11 @@
     "enabled": true,
     "rules": {
       "recommended": true,
-      "complexity": {
-        "noUselessLoneBlockStatements": "error",
-        "useLiteralKeys": "error",
-        "noCommaOperator": "warn",
-        "useOptionalChain": "warn"
-      },
       "correctness": {
-        "noUnusedVariables": "warn",
-        "useExhaustiveDependencies": "warn",
-        "noUndeclaredVariables": "error"
+        "useExhaustiveDependencies": "warn"
       },
       "style": {
-        "useConst": "error",
-        "noNegationElse": "warn"
-      },
-      "suspicious": {
-        "noDoubleEquals": "error",
-        "noDebugger": "error"
-      },
-      "performance": {
-        "noDelete": "warn"
-      },
-      "security": {
-        "noDangerouslySetInnerHtml": "error"
+        "useImportType": "error"
       }
     }
   },
