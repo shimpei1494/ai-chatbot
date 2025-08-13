@@ -36,21 +36,11 @@ import {
   ReasoningTrigger,
 } from '@/components/ai-elements/reasoning';
 import { Loader } from '@/components/ai-elements/loader';
-
-const models = [
-  {
-    name: 'GPT 4o',
-    value: 'openai/gpt-4o',
-  },
-  {
-    name: 'Deepseek R1',
-    value: 'deepseek/deepseek-r1',
-  },
-];
+import { AVAILABLE_MODELS, DEFAULT_MODEL } from '@/config/models';
 
 const ChatBotDemo = () => {
   const [input, setInput] = useState('');
-  const [model, setModel] = useState<string>(models[0].value);
+  const [model, setModel] = useState<string>(DEFAULT_MODEL.value);
   const [webSearch, setWebSearch] = useState(false);
   const { messages, sendMessage, status } = useChat();
 
@@ -161,9 +151,9 @@ const ChatBotDemo = () => {
                   <PromptInputModelSelectValue />
                 </PromptInputModelSelectTrigger>
                 <PromptInputModelSelectContent>
-                  {models.map((model) => (
-                    <PromptInputModelSelectItem key={model.value} value={model.value}>
-                      {model.name}
+                  {AVAILABLE_MODELS.map((aiModel) => (
+                    <PromptInputModelSelectItem key={aiModel.value} value={aiModel.value}>
+                      {aiModel.name}
                     </PromptInputModelSelectItem>
                   ))}
                 </PromptInputModelSelectContent>
